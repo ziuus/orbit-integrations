@@ -10,14 +10,13 @@ use orbit_ext_sdk::ui::{span, Block, Color, Line, Style, Widget};
 // ── Widget Builders ───────────────────────────────────────────────────────────
 
 fn build_my_widget(_w: u16, _h: u16) -> Widget {
-    let mut lines = Vec::new();
-
-    lines.push(Line::new(vec![
-        span("Hello from ", Style::default()),
-        span("WASM!", Style::fg(Color::GREEN).bold()),
-    ]));
-
-    lines.push(Line::text("Edit src/lib.rs to change this.", Style::dim()));
+    let lines = vec![
+        Line::new(vec![
+            span("Hello from ", Style::default()),
+            span("WASM!", Style::fg(Color::GREEN).bold()),
+        ]),
+        Line::text("Edit src/lib.rs to change this.", Style::dim()),
+    ];
 
     Widget::paragraph(lines).block(Block::titled(" MY EXTENSION ".to_string()))
 }

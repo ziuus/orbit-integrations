@@ -2,6 +2,117 @@
     "api_version": "0.10.0",
     "extensions": [
         {
+            "id": "page_observability",
+            "name": "System Sentry & Deep Observability",
+            "description": "Deep kernel & process observability suite. Includes Sentinel security anomaly detector, IOWatch disk attribution, NetScope socket tracking, PortWatch listening ports, ProcTrace ancestry tree, and ServiceWatch systemd monitor.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "",
+            "sha256": "",
+            "type": "page",
+            "components": [
+                "sentinel",
+                "iowatch_main",
+                "netscope_main",
+                "portwatch_main",
+                "proctrace_main",
+                "servicewatch_main"
+            ],
+            "layout": [
+                [
+                    "sentinel",
+                    "iowatch_main"
+                ],
+                [
+                    "netscope_main",
+                    "portwatch_main"
+                ],
+                [
+                    "proctrace_main",
+                    "servicewatch_main"
+                ]
+            ]
+        },
+        {
+            "id": "sentinel",
+            "name": "Sentinel System Sentry",
+            "description": "Anomaly detection, incident tracking, and health metrics engine.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/sentinel.wasm",
+            "sha256": "574ae2a5f1fc442eaa272f2acb9cc7ff15ccceca3f8efcbc4ff746e29cf4d7e9",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
+            "id": "iowatch_main",
+            "name": "IOWatch",
+            "description": "Process disk I/O monitoring, throughput tracking, top I/O leaderboard, and activity timeline.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/iowatch_main.wasm",
+            "sha256": "fddb9663ecd025c09116ca578cf065ca530e18d71743c09ce6ac3f3d9ce43313",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
+            "id": "netscope_main",
+            "name": "NetScope",
+            "description": "Live socket network connection tracking, bandwidth monitor, connection table, and activity stream.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/netscope_main.wasm",
+            "sha256": "872d782b9008baa92ba381767ac257b9290ae027756e18a9175009ae74001841",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
+            "id": "portwatch_main",
+            "name": "PortWatch",
+            "description": "Active listening port monitor, socket ownership inspector, and port lifecycle events.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/portwatch_main.wasm",
+            "sha256": "ded5e1c7992997d2f129e5b81754ecd04d130d9d718f7696405e01d8772b7037",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
+            "id": "proctrace_main",
+            "name": "ProcTrace",
+            "description": "Process ancestry hierarchy tree, lifecycle tracker, and fork/exec activity timeline.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/proctrace_main.wasm",
+            "sha256": "f3c8042fb13b59555086c660b213eb49769c141be4b1410400652337d6578d64",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
+            "id": "servicewatch_main",
+            "name": "ServiceWatch",
+            "description": "Systemd service status, state transitions, units inspector, and failure history.",
+            "version": "0.1.0",
+            "api_version": "0.10.0",
+            "author": "zius",
+            "wasm_url": "https://raw.githubusercontent.com/ziuus/orbit-integrations/main/artifacts/servicewatch_main.wasm",
+            "sha256": "aa789f3d6892b7f7a4a3250812be82e05579df3b7ccf93e0f5ec37c116994aa9",
+            "type": "component",
+            "components": [],
+            "layout": []
+        },
+        {
             "id": "crypto_coin",
             "name": "3D Rotating Coin",
             "description": "High-detail mathematically rendered 3D crypto coin with realistic phong shading and reeded rim.",
