@@ -56,7 +56,7 @@ This repository provides starter templates for every extension type:
 ### 1. Scaffold from the Template
 ```bash
 git clone https://github.com/ziuus/orbit-integrations
-cp -r orbit-integrations/templates/component my-extension
+python3 orbit-integrations/scripts/new-component.py my_extension my-extension
 cd my-extension
 ```
 
@@ -80,14 +80,16 @@ pub fn render_widget(id: String) -> FnResult<Vec<u8>> {
 ```
 
 ### 3. Test Locally in Orbit (No Publishing Needed)
-Compile and symlink your widget into your local Orbit configuration:
+The scaffold command uses Python 3 without additional packages. Its standalone file-layout regression tests can be run with Python 3.11+: `python3 scripts/test-new-component.py -v` from the integration repository.
+
+The scaffold vendors the current SDK and aligns the crate, exported metadata ID, and WASM filename. Compile and link into your local Orbit configuration:
 
 ```bash
 cargo build --target wasm32-unknown-unknown --release
 orbit link target/wasm32-unknown-unknown/release/my_extension.wasm
 ```
 
-Add `"my_extension"` to `[extensions] enabled` in `~/.config/orbit/config.toml` and open Orbit.
+The link command modifies your local Orbit configuration. Verify `"my_extension"` is enabled and add `"my_extension_widget"` to the dashboard layout. Open Orbit to view your widget.
 
 ---
 
