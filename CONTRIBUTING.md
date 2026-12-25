@@ -12,7 +12,7 @@ Use our provided template to scaffold your WASM micro-extension.
 ```bash
 # Clone this repository just to get the template
 git clone https://github.com/ziuus/orbit-integrations
-cp -r orbit-integrations/orbit-extension-template my-orbit-extension
+python3 orbit-integrations/scripts/new-component.py my_extension my-orbit-extension
 cd my-orbit-extension
 ```
 Edit `src/lib.rs` and `Cargo.toml` to build your desired functionality. Use `orbit link /path/to/wasm` to test it locally in Orbit.
@@ -33,7 +33,7 @@ To make your extension available to all Orbit users via `orbit search` and `orbi
    - `description`: Short description
    - `author`: Your name/handle
    - `repo`: URL to your GitHub repository
-   - `wasmUrl`: Direct download URL to the `.wasm` file in your GitHub Release
+   - `wasm_url`: Direct download URL to the `.wasm` file in your GitHub Release
    - `sha256`: The SHA-256 hash of your `.wasm` file (run `sha256sum your_plugin.wasm`)
 3. Open a Pull Request!
 
