@@ -49,6 +49,8 @@ This repository provides starter templates for every extension type:
 | **Page (Workspace)** | [`templates/page/`](templates/page/) | Multi-column responsive dashboard layout (`page.toml`). |
 | **Theme (Palette)** | [`templates/theme/`](templates/theme/) | Custom 9-color hex palette definition (`theme.toml`). |
 
+For a small, reproducible source-only starter ZIP (component, page and theme templates, vendored SDK and license), see the [starter kit instructions](docs/STARTER_KIT.md). Create it locally with `python3 scripts/package-starter-kit.py ./orbit-starter-kit.zip`; no registry binaries are included and no build, linking or publication occurs.
+
 ---
 
 ## 🛠️ Developer Tutorial: Building a Component Extension
